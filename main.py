@@ -17,8 +17,8 @@ def main():
     
     portfolio = Portfolio(name="My Portfolio")
     
-    portfolio.add_holding(meta, Decimal("10"))  # 10 shares of META
-    portfolio.add_holding(aapl, Decimal("20"))  # 20 shares of AAPL
+    portfolio.add_holding(meta, Decimal("10"))  
+    portfolio.add_holding(aapl, Decimal("20"))  
     
     portfolio.set_target_allocations({
         "META": Decimal("40"),  
