@@ -15,12 +15,12 @@ A Python library for managing stock portfolios and calculating rebalancing actio
 pip install -e .
 ```
 
-# Clone repository
+## Clone repository
 ```bash
 git clone https://github.com/sufragad0r/portafolio.git
-cd portfolio-rebalancer
+cd portfolio
 ```
-# Create virtual environment
+## Create virtual environment
 ```bash
 python -m venv venv
 source venv/bin/activate
